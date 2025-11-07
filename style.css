@@ -1,0 +1,570 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+    Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  color: #434242;
+}
+
+.nav {
+  width: 100%;
+  background-color: #ffffff;
+  border-bottom: 1px solid #efefef;
+}
+
+.nav div,
+.nav form {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.nav form {
+  padding: 8px 0;
+  margin-left: 32px;
+  padding-bottom: 10px;
+  border-bottom: 3px solid #efefef;
+}
+
+.nav .logo {
+  padding: 8px 8px;
+  background-color: #e60012;
+}
+
+.nav .logo img {
+  height: 50%;
+  width: 100px;
+}
+
+#searchInput {
+  margin-right: 50px;
+  border: none;
+  background-color: transparent;
+  width: 300px;
+}
+
+#categoriesSelect {
+  border: none;
+  background-color: transparent;
+}
+
+.nav ul {
+  padding: 8px 0;
+  display: inline-block;
+  margin-left: 600px;
+}
+
+.nav ul li {
+  display: inline-block;
+  cursor: pointer;
+  margin: 0 12px;
+  color: #434242;
+}
+
+.secondNav {
+  border-top: 1px solid #efefef;
+  border-bottom: 1px solid #efefef;
+}
+
+.secondNav ul {
+  display: block;
+  width: fit-content;
+  margin: auto;
+}
+
+.secondNav ul li {
+  display: inline-block;
+}
+
+.secondNav ul li select {
+  border: none;
+  padding: 9px;
+  font-weight: bold;
+}
+
+.secondNav ul li select.active {
+  border-bottom: 4px solid #e60012;
+  color: #e60012;
+}
+
+.thirdNav {
+  background-color: #efefef;
+}
+
+.thirdNav div {
+  width: fit-content;
+  margin: auto;
+  padding: 12px 0;
+}
+
+select {
+  cursor: pointer;
+}
+
+#firstSection {
+  background-color: #d6f0fa;
+}
+
+.container {
+  width: 70%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#firstSection .card {
+  width: 70%;
+  margin: auto;
+  background-color: #ffffff;
+  padding: 48px 80px;
+  border-radius: 8px;
+  box-shadow: 0px 0px 16px #00000055;
+  position: relative;
+  bottom: -48px;
+}
+
+#firstSection .card .accordion {
+  font-weight: bold;
+  margin-bottom: 24px;
+}
+
+#firstSection .card .accordion .accordionText {
+  opacity: 0.4;
+}
+
+.product > div {
+  display: inline-block;
+  vertical-align: top;
+}
+
+.product > .image {
+  margin-right: 24px;
+}
+
+.product > .image img {
+  border-radius: 8px;
+  width: 560px;
+  height: 390px;
+}
+
+.product > .content p:first-child {
+  border-bottom: 2px solid #e60012;
+  width: fit-content;
+  padding-bottom: 4px;
+}
+
+.product > .content h2 {
+  margin: 24px 0 48px 0;
+}
+
+.product > .content h2 {
+  margin: 24px 0 48px 0;
+}
+
+.product > .content .priceSection {
+  width: 100%;
+  margin-bottom: 24px;
+}
+
+.product > .content .priceSection h3 {
+  display: inline-block;
+  margin-right: 500px;
+  font-weight: normal;
+  font-size: 32px;
+}
+
+.product > .content .priceSection span {
+}
+
+.product button {
+  background-color: #e60012;
+  padding: 12px 250px;
+  font-weight: 500;
+  border-radius: 4px;
+  color: #ffffff;
+  font-size: 24px;
+  border: none;
+  margin: 32px 0;
+}
+
+.product .small-images {
+  margin: 16px 0;
+}
+.product .small-images img {
+  width: 100px;
+  margin-right: 16px;
+  border-radius: 8px;
+}
+
+.product .text {
+  margin-top: 24px;
+  display: block;
+}
+
+.product .text img {
+  width: 64px;
+  vertical-align: middle;
+  margin-right: 16px;
+}
+
+.product .text hr {
+  margin: 6px 0;
+}
+
+.product .text div {
+  display: inline-block;
+  max-width: 380px;
+  vertical-align: middle;
+}
+
+#secondSection {
+  margin-top: 124px;
+}
+
+#secondSection > div {
+  vertical-align: top;
+  display: inline-block;
+  width: 45%;
+}
+
+#secondSection > div:first-child {
+  margin-right: 2.5%;
+}
+
+#secondSection > div:first-child p {
+  margin-bottom: 24px;
+}
+
+#secondSection img {
+  border-radius: 8px;
+}
+
+#secondSection > div:first-child button {
+  color: #e60012;
+  font-weight: bold;
+  font-size: 24px;
+  border: none;
+  background-color: transparent;
+}
+
+.thirdSectionCard {
+  padding: 24px;
+  background-color: #efefef;
+}
+
+#thirdSection {
+  margin-top: 64px;
+}
+
+#thirdSection > div {
+  display: inline-block;
+  vertical-align: top;
+  width: 45%;
+  height: 250px;
+}
+
+#thirdSection > div:first-child {
+  margin-right: 2%;
+}
+
+#thirdSection .cards {
+  width: 100%;
+}
+
+#thirdSection h3 {
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+#thirdSection .cards > div {
+  display: inline-block;
+  width: 25%;
+  margin-right: 6%;
+  overflow: hidden;
+  text-align: center;
+}
+
+#thirdSection .cards > div > div {
+  background-color: #0b2b6b;
+  width: 100%;
+  height: 50px;
+  vertical-align: middle;
+  padding-top: 25px;
+  border-radius: 4px;
+  margin-bottom: 16px;
+}
+
+#thirdSection .text {
+  width: calc(100% - 48px);
+  background-color: #ffffff;
+  padding: 24px;
+  box-shadow: 0px 0px 16px #00000055;
+  border-radius: 4px;
+}
+
+#thirdSection .text img {
+  width: 100px;
+  vertical-align: middle;
+  margin-right: 16px;
+}
+
+#thirdSection .text hr {
+  margin: 8px 0;
+}
+
+#thirdSection .text div {
+  width: 320px;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+#forthSection table {
+  border-top: 1px solid #efefef;
+  margin-top: 40px;
+}
+
+#forthSection table td,
+#forthSection table th {
+  border-bottom: 1px solid #efefef;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+#forthSection table td {
+}
+
+#forthSection table th {
+  text-align: left;
+  width: 400px;
+}
+
+#forthSection table tr {
+  border: 10px solid green;
+}
+
+#forthSection table td span {
+  color: #e60012;
+  font-weight: bold;
+  display: inline-block;
+  padding-bottom: 4px;
+  border-bottom: 1px solid #e60012;
+  margin-right: 16px;
+}
+
+#fifthSection {
+  margin-top: 64px;
+  padding: 24px;
+  border-radius: 8px;
+  background-color: #efefef;
+}
+#fifthSection > div {
+  display: inline-block;
+  vertical-align: top;
+}
+
+#fifthSection > div:first-child {
+  max-width: 650px;
+}
+
+#fifthSection > div:nth-child(2) {
+  width: calc(100% - 680px);
+  position: relative;
+  bottom: -24px;
+}
+
+#fifthSection > div:nth-child(2) img {
+  width: 100%;
+}
+
+#fifthSection div div {
+  padding: 12px 24px;
+  background-color: #e60012;
+  display: inline-block;
+  color: white;
+  font-weight: bold;
+  font-size: 24px;
+}
+
+#fifthSection div button {
+  padding: 12px 24px;
+  background-color: #e60012;
+  display: inline-block;
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+  border: none;
+  border-radius: 4px;
+  margin-top: 16px;
+}
+
+#fifthSection h3 {
+  font-size: 18px;
+  margin: 24px 0;
+}
+
+#fifthSection span {
+  display: inline-block;
+  margin-left: 8px;
+  padding-bottom: 2px;
+  color: #e60012;
+  border-bottom: 1px solid #e60012;
+}
+
+#sixthSection {
+  padding: 64px 0;
+}
+
+#sixthSection h2 {
+  margin-bottom: 32px;
+}
+
+#sixthSection .card {
+  border: 2px solid #efefef;
+}
+
+#sixthSection .card h5 {
+  padding: 6px 0;
+}
+
+#sixthSection .card.sale h5 {
+  background-color: #e60012;
+  color: white;
+  text-align: center;
+}
+
+#sixthSection .card .salePercentage {
+  width: fit-content;
+  padding: 12px 12px;
+  background-color: #e60012;
+  color: white;
+  margin: 64px 0 24px;
+}
+
+#sixthSection .card h3 {
+  margin-bottom: 16px;
+}
+
+#sixthSection .card h3 span:nth-child(2) {
+  text-decoration: line-through;
+  font-size: 16px;
+  margin-left: 16px;
+  font-weight: normal;
+}
+
+#sixthSection .card .content {
+  padding: 24px;
+}
+
+#sixthSection .card .imgDiv {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+}
+
+#sixthSection .card div div p {
+  margin-right: 180px;
+  padding-bottom: 2px;
+  border-bottom: 1px solid #e60012;
+}
+
+#sixthSection .card div div * {
+  vertical-align: middle;
+  display: inline-flex;
+}
+
+#sixthSection .cards .card {
+  display: inline-block;
+  width: 29%;
+  margin-right: 3%;
+}
+
+#sixthSection .cards {
+  padding: 24px;
+}
+
+#sixthSection > p {
+  font-size: 14px;
+  opacity: 0.8;
+  color: #434242;
+}
+
+#sixthSection > p:first-of-type {
+  margin-top: 64px;
+  margin-bottom: 16px;
+}
+
+#seventhSection {
+  padding: 32px 232px;
+  background-color: #e60012;
+}
+
+#seventhSection > * {
+  vertical-align: middle;
+}
+
+#seventhSection img {
+  margin-right: 900px;
+}
+
+#seventhSection span {
+  font-size: 48px;
+  margin-right: 12px;
+}
+
+.navbarDiv.first {
+  border-left: none;
+}
+
+.navbarDiv.block > div {
+  display: block;
+}
+
+.navbarDiv.block > div:first-child {
+  margin-bottom: 32px;
+}
+
+.navbarDiv {
+  display: inline-block;
+  vertical-align: top;
+  padding-left: 24px;
+  padding-right: 48px;
+  border-left: 1px solid #efefef;
+}
+
+.navbarDiv h2 {
+  margin-bottom: 20px;
+  font-weight: normal;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.navbarDiv p {
+  margin-bottom: 16px;
+  color: #e60012;
+  font-weight: 500;
+}
+
+#eighthSection {
+  padding: 32px 232px;
+}
+
+#footer {
+  padding: 32px 232px;
+  background-color: #434242;
+}
+
+#footer > div,
+#footer > ul,
+#footer li,
+#footer span {
+  display: inline-block;
+  color: #ffffff;
+}
+
+#footer > div,
+#footer > ul {
+  margin-right: 48px;
+}
+
+#footer li {
+  margin-right: 16px;
+}
+
